@@ -62,6 +62,10 @@ morse-decoder-avr-private/
 
 It can be requested by email: **gcofone@fi.uba.ar**.
 
+## About this repository
+
+Claude (Anthropic's AI assistant) may appear in this repository's contributor list because it was used in 2026 to organize the files and prepare them for GitHub. The project work itself was done by the author listed above.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
